@@ -52,6 +52,10 @@
     .story-hero-content .hero-sub{font-size:1.1rem;color:rgba(255,255,255,0.85);line-height:1.7;margin-bottom:28px;}
     .hero-cta-btn{display:inline-block;background:#f59e0b;color:#1a1a2e;padding:16px 36px;border-radius:10px;font-weight:800;font-size:1.05rem;text-decoration:none;transition:background 0.2s;box-shadow:0 4px 16px rgba(245,158,11,0.4);}
     .hero-cta-btn:hover{background:#d97706;}
+    .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;}
+    .hero-blog-btn{display:inline-block;color:#fff;border:2px solid rgba(255,255,255,0.78);padding:14px 24px;border-radius:10px;font-weight:750;font-size:0.98rem;text-decoration:none;background:rgba(15,10,40,0.34);transition:background 0.2s,border-color 0.2s;}
+    .hero-blog-btn:hover{color:#fff;background:rgba(124,58,237,0.55);border-color:#fff;}
+    @media(max-width:560px){.hero-actions{align-items:stretch;flex-direction:column;}.hero-cta-btn,.hero-blog-btn{text-align:center;padding-left:18px;padding-right:18px;}}
     .hero-cta-note{font-size:0.82rem;color:rgba(255,255,255,0.5);margin-top:10px;}
     .trust-pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
     .trust-pill{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:5px 14px;font-size:0.8rem;color:rgba(255,255,255,0.9);}
@@ -203,6 +207,15 @@
     <p class="news-banner-detail">Multiuse passports are not available yet and current Animal Health Certificate rules still apply. The date remains subject to UK and EU procedures. <a href="https://www.gov.uk/guidance/pet-animals-preparing-for-changes" target="_blank" rel="noopener noreferrer">Read the official GOV.UK announcement →</a></p>
   </aside>
 
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="site-nav-brand" href="/">UK Pet Passport</a>
+    <div class="site-nav-links">
+      <a class="site-nav-blog" href="https://blog.ukpetpassport.com/">Pet Travel Blog</a>
+      <a href="https://blog.ukpetpassport.com/posts/animal-health-certificate-guide/">AHC Guide</a>
+      <a href="#checklist">Free Checklist</a>
+    </div>
+  </nav>
+
   <section class="story-hero">
     <div class="story-hero-bg"></div>
     <div class="story-hero-overlay"></div>
@@ -215,7 +228,10 @@
         <span class="trust-pill">✅ UK-based guidance</span>
         <span class="trust-pill">✅ Dogs, cats &amp; ferrets</span>
       </div>
-      <a href="#checklist" class="hero-cta-btn">📬 Join the Bulletin + Get the Free Checklist →</a>
+      <div class="hero-actions">
+        <a href="#checklist" class="hero-cta-btn">📬 Join the Bulletin + Get the Free Checklist →</a>
+        <a href="https://blog.ukpetpassport.com/posts/uk-pet-passports-planned-march-2028/" class="hero-blog-btn">Read the latest passport news →</a>
+      </div>
       <p class="hero-cta-note">Official-rule updates — no spam — unsubscribe any time</p>
     </div>
   </section>
